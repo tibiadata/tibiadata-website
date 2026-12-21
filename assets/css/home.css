@@ -11,12 +11,12 @@
 }
 
 .home-api-intro > p:last-child {
-  color: #53636c;
+  color: var(--site-muted);
   margin-bottom: 0;
 }
 
 .home-api-eyebrow {
-  color: #285d78;
+  color: var(--site-accent);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.09em;
@@ -34,8 +34,8 @@
 }
 
 .home-api-card {
-  background: #fff;
-  border: 1px solid #d5e0e5;
+  background: var(--site-card-bg);
+  border: 1px solid var(--site-border);
   border-radius: 0.75rem;
   box-shadow: 0 2px 8px rgb(36 51 59 / 4%);
   padding: 1.25rem;
@@ -50,7 +50,7 @@
 
 .home-api-icon {
   align-items: center;
-  background: #e6f0f3;
+  background: var(--site-icon-bg);
   border-radius: 0.5rem;
   display: inline-flex;
   flex: 0 0 2.5rem;
@@ -64,7 +64,7 @@
 }
 
 .home-api-card p {
-  color: #53636c;
+  color: var(--site-muted);
   line-height: 1.5;
   margin: 0;
 }

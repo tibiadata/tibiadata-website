@@ -36,6 +36,13 @@ test("info pages render their own sidebar without losing their content", () => {
     const contact = read("contact");
     const faq = read("faq");
     for (const page of ["", "about", "contact", "faq"]) assertCommonSidebarLinks(read(page));
+    for (const page of ["", "about", "contact", "faq", "blog", "terms", "privacy-policy"]) {
+      const html = read(page);
+      assert.doesNotMatch(html, /\/js\/color-mode\.js/);
+      assert.doesNotMatch(html, /id="site-theme-control"/);
+      assert.match(html, /href="\/css\/site\.min\.[a-f0-9]+\.css"/);
+    }
+    assert.match(read(""), /<a class="btn btn-solid theme-primary" href="https:\/\/docs\.tibiadata\.com\/">Explore the API documentation<\/a>/);
     assert.match(read(""), /href="\/" aria-current="page">Home<\/a>/);
     assert.match(about, /href="\/about\/" aria-current="page">About<\/a>/);
     assert.doesNotMatch(about, /href="\/" aria-current="page">Home<\/a>/);

@@ -1,3 +1,23 @@
+:root {
+  --site-muted: light-dark(#53636c, #d2d7dc);
+  --site-accent: light-dark(#285d78, #9bd5ed);
+  --site-card-bg: light-dark(#fff, #292c30);
+  --site-border: light-dark(#d5e0e5, #69727b);
+  --site-icon-bg: light-dark(#e6f0f3, #414952);
+  --site-icon-filter: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --site-icon-filter: invert(1);
+  }
+}
+
+.sidebar-icon,
+.home-api-icon img {
+  filter: var(--site-icon-filter);
+}
+
 .site-header .site-nav a,
 .site-header .site-brand,
 .site-header .site-nav a:hover,
