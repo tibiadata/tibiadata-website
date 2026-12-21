@@ -1,6 +1,24 @@
 ---
 title: TibiaData API
 description: A RESTful API providing Tibia information in JSON format.
+sidebar:
+  title: About us
+  links:
+    - title: Discord
+      icon: discord
+      description: Join the TibiaData community on Discord.
+      text: Join the Discord server
+      url: https://discord.gg/zpAbn9J8WW
+    - title: Documentation
+      icon: book
+      description: Explore the TibiaData API and its endpoints.
+      text: Explore the docs
+      url: https://docs.tibiadata.com/
+    - title: Assets
+      icon: collection
+      description: JSON data for worlds, creatures, spells, and more.
+      text: Explore assets
+      url: https://assets.tibiadata.com/
 categories:
   - title: Characters
     icon: person-badge

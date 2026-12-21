@@ -1,0 +1,22 @@
+{{ $sidebar := .Params.sidebar }}
+{{ if not $sidebar }}
+  {{ with .CurrentSection }}
+    {{ if not .IsHome }}{{ $sidebar = .Params.sidebar }}{{ end }}
+  {{ end }}
+{{ end }}
+{{ if not $sidebar }}{{ $sidebar = site.Params.sidebar }}{{ end }}
+{{ with $sidebar }}
+  <aside class="col-12 md:col-5 lg:col-4" aria-labelledby="page-sidebar-heading">
+    <div class="px-3 md:px-4 pt-4 md:pt-0">
+      <h2 id="page-sidebar-heading" class="pb-2 border-bottom">{{ .title }}</h2>
+      {{ range $index, $link := site.Params.commonSidebarLinks }}
+        {{ partial "sidebar-item.html" (dict "link" $link "first" (eq $index 0) "compact" true) }}
+      {{ end }}
+      {{ range .links }}
+        {{ partial "sidebar-item.html" (dict "link" .) }}
+      {{ end }}
+    </div>
+  </aside>
+  {{ $license := resources.FromString "licenses/bootstrap-icons.txt" (readFile "node_modules/bootstrap-icons/LICENSE") }}
+  <!-- Bootstrap Icons license: {{ $license.RelPermalink }} -->
+{{ end }}

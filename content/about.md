@@ -3,6 +3,24 @@ title: About this site
 layout: info
 eyebrow: About TibiaData
 sectionTitle: The project
+sidebar:
+  title: Explore more
+  links:
+    - title: Assets
+      icon: collection
+      description: Browse JSON data for worlds, creatures, spells, and more.
+      text: Explore assets
+      url: https://assets.tibiadata.com/
+    - title: Service status
+      icon: activity
+      description: Check the status of TibiaData services.
+      text: View status
+      url: https://status.tibiadata.com/
+    - title: Get in touch
+      icon: chat-dots
+      description: Have a question or feedback? We'd love to hear from you.
+      text: Contact us
+      url: /contact/
 cards:
   - title: What we do
     icon: braces

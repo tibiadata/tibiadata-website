@@ -1,0 +1,20 @@
+{{ define "main" }}
+  <div class="row">
+    <div class="col-12 md:col-7 lg:col-8">
+      <div class="px-3 md:px-4">
+        <h1>{{ .Title }}</h1>
+        {{ .Content }}
+        <ul class="list-unstyled">
+          {{ range .Pages }}
+            <li class="mb-4">
+              <h2 class="h4"><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+              {{ with .Date }}<time class="fg-secondary" datetime="{{ .Format "2006-01-02" }}">{{ . | time.Format ":date_long" }}</time>{{ end }}
+              {{ with .Summary }}<div>{{ . }}</div>{{ end }}
+            </li>
+          {{ end }}
+        </ul>
+      </div>
+    </div>
+    {{ partial "page-sidebar.html" . }}
+  </div>
+{{ end }}

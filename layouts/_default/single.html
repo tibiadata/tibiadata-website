@@ -1,0 +1,14 @@
+{{ define "main" }}
+  <div class="row">
+    <div class="col-12 md:col-7 lg:col-8">
+      <div class="px-3 md:px-4">
+        <article class="text-break">
+          <h1>{{ .Title }}</h1>
+          {{ with .Date }}<p class="fg-secondary"><time datetime="{{ .Format "2006-01-02" }}">{{ . | time.Format ":date_long" }}</time></p>{{ end }}
+          {{ .Content }}
+        </article>
+      </div>
+    </div>
+    {{ partial "page-sidebar.html" . }}
+  </div>
+{{ end }}

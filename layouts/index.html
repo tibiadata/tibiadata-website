@@ -48,55 +48,6 @@
       </div>
     </div>
 
-    <aside class="col-12 md:col-5 lg:col-4" aria-labelledby="about-heading">
-      <div class="px-3 md:px-4 pt-4 md:pt-0">
-        <h2 id="about-heading" class="pb-2 border-bottom">About us</h2>
-        <div class="d-flex align-items-start gap-3 py-3">
-          {{ $icon := resources.FromString "icons/sidebar/patch-check.svg" (readFile "node_modules/bootstrap-icons/icons/patch-check.svg") }}
-          <img src="{{ $icon.RelPermalink }}" width="28" height="28" alt="" class="flex-shrink-0">
-          <div>
-            <h3 class="h4">Official fansite</h3>
-            <p class="mb-2">TibiaData is a supported Tibia fansite.</p>
-            <p><a href="{{ "about/" | relURL }}">Discover TibiaData <span aria-hidden="true">&rarr;</span></a></p>
-          </div>
-        </div>
-        <div class="d-flex align-items-start gap-3 pb-3">
-          {{ $icon := resources.FromString "icons/sidebar/github.svg" (readFile "node_modules/bootstrap-icons/icons/github.svg") }}
-          <img src="{{ $icon.RelPermalink }}" width="28" height="28" alt="" class="flex-shrink-0">
-          <div>
-            <h3 class="h4">Open source</h3>
-            <p class="mb-2">Explore the projects behind TibiaData.</p>
-            <p><a href="https://github.com/tibiadata">View on GitHub <span aria-hidden="true">&rarr;</span></a></p>
-          </div>
-        </div>
-        <div class="d-flex align-items-start gap-3 pb-3">
-          {{ $icon := resources.FromString "icons/sidebar/discord.svg" (readFile "node_modules/bootstrap-icons/icons/discord.svg") }}
-          <img src="{{ $icon.RelPermalink }}" width="28" height="28" alt="" class="flex-shrink-0">
-          <div>
-            <h3 class="h4">Discord</h3>
-            <p class="mb-2">Join the TibiaData community on Discord.</p>
-            <p><a href="https://discord.gg/zpAbn9J8WW">Join the Discord server <span aria-hidden="true">&rarr;</span></a></p>
-          </div>
-        </div>
-        <div class="d-flex align-items-start gap-3 pb-3">
-          {{ $icon := resources.FromString "icons/sidebar/book.svg" (readFile "node_modules/bootstrap-icons/icons/book.svg") }}
-          <img src="{{ $icon.RelPermalink }}" width="28" height="28" alt="" class="flex-shrink-0">
-          <div>
-            <h3 class="h4">Documentation</h3>
-            <p class="mb-2">Explore the TibiaData API and its endpoints.</p>
-            <p><a href="https://docs.tibiadata.com/">Explore the docs <span aria-hidden="true">&rarr;</span></a></p>
-          </div>
-        </div>
-        <div class="d-flex align-items-start gap-3">
-          {{ $icon := resources.FromString "icons/sidebar/collection.svg" (readFile "node_modules/bootstrap-icons/icons/collection.svg") }}
-          <img src="{{ $icon.RelPermalink }}" width="28" height="28" alt="" class="flex-shrink-0">
-          <div>
-            <h3 class="h4">Assets</h3>
-            <p class="mb-2">JSON data for worlds, creatures, spells, and more.</p>
-            <p><a href="https://assets.tibiadata.com/">Explore assets <span aria-hidden="true">&rarr;</span></a></p>
-          </div>
-        </div>
-      </div>
-    </aside>
+    {{ partial "page-sidebar.html" . }}
   </div>
 {{ end }}
