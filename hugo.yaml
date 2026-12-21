@@ -33,12 +33,14 @@ params:
             url: https://github.com/tibiadata/tibiadata-api-docs
           - name: tibiadata-api-go
             url: https://github.com/tibiadata/tibiadata-api-go
-          - name: tibiadata-docker-compose
-            url: https://github.com/tibiadata/tibiadata-docker-compose
+          - name: tibiadata-api-mcp
+            url: https://github.com/tibiadata/tibiadata-api-mcp
           - name: tibiadata-helm-charts
             url: https://github.com/tibiadata/tibiadata-helm-charts
           - name: tibiadata-website
             url: https://github.com/tibiadata/tibiadata-website
+          - name: tibiadata-website-theme
+            url: https://github.com/tibiadata/tibiadata-website-theme
     social:
       - name: TibiaData on GitHub
         url: https://github.com/tibiadata
@@ -52,7 +54,6 @@ params:
       - name: TibiaData on Discord
         url: https://discord.gg/zpAbn9J8WW
         icon: discord
-    source: "Data sourced from [tibia.com](https://www.tibia.com/), the official Tibia website."
     legal: >-
       Tibia is a registered trademark of [CipSoft GmbH](https://www.cipsoft.com/en/).
       Tibia and related products are copyrighted by
@@ -85,16 +86,9 @@ menus:
     - name: FAQ
       pageRef: /faq
       weight: 5
-  footerLegal:
-    - name: About
-      pageRef: /about
-      weight: 1
-    - name: Contact
-      pageRef: /contact
-      weight: 2
     - name: Terms of Use
       pageRef: /terms
-      weight: 3
+      weight: 6
     - name: Privacy Policy
       pageRef: /privacy-policy
-      weight: 4
+      weight: 7
