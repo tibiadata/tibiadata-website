@@ -8,8 +8,93 @@ module:
   imports:
     - path: github.com/tibiadata/tibiadata-website-theme
 
+params:
+  socialSection:
+    enabled: true
+  footer:
+    copyright:
+      startYear: 2016
+      holder: TibiaData
+      creator:
+        name: Tobias Lindberg
+        url: https://github.com/tobiasehlert
+    about:
+      title: About TibiaData
+      text: A RESTful API providing information in JSON format from Tibia's official website, tibia.com.
+    image:
+      src: images/supported-fansite.png
+      alt: Tibia supported fansite icon
+    columns:
+      - title: GitHub repos
+        links:
+          - name: tibiadata-api-assets
+            url: https://github.com/tibiadata/tibiadata-api-assets
+          - name: tibiadata-api-docs
+            url: https://github.com/tibiadata/tibiadata-api-docs
+          - name: tibiadata-api-go
+            url: https://github.com/tibiadata/tibiadata-api-go
+          - name: tibiadata-docker-compose
+            url: https://github.com/tibiadata/tibiadata-docker-compose
+          - name: tibiadata-helm-charts
+            url: https://github.com/tibiadata/tibiadata-helm-charts
+          - name: tibiadata-website
+            url: https://github.com/tibiadata/tibiadata-website
+    social:
+      - name: TibiaData on GitHub
+        url: https://github.com/tibiadata
+        icon: github
+      - name: TibiaData on Twitter
+        url: https://twitter.com/TibiaData
+        icon: twitter-x
+      - name: TibiaData on Facebook
+        url: https://www.facebook.com/TibiaData
+        icon: facebook
+      - name: TibiaData on Discord
+        url: https://discord.gg/zpAbn9J8WW
+        icon: discord
+    source: "Data sourced from [tibia.com](https://www.tibia.com/), the official Tibia website."
+    legal: >-
+      Tibia is a registered trademark of [CipSoft GmbH](https://www.cipsoft.com/en/).
+      Tibia and related products are copyrighted by
+      [CipSoft GmbH](https://www.cipsoft.com/en/).
+
 menus:
   main:
     - name: About
       pageRef: /about
       weight: 1
+    - name: FAQ
+      pageRef: /faq
+      weight: 2
+    - name: Contact
+      pageRef: /contact
+      weight: 3
+  footer:
+    - name: About
+      pageRef: /about
+      weight: 1
+    - name: Blog
+      url: https://tibiadata.com/blog/
+      weight: 2
+    - name: Contact
+      pageRef: /contact
+      weight: 3
+    - name: Docs
+      url: https://docs.tibiadata.com/
+      weight: 4
+    - name: FAQ
+      pageRef: /faq
+      weight: 5
+  footerLegal:
+    - name: About
+      pageRef: /about
+      weight: 1
+    - name: Contact
+      pageRef: /contact
+      weight: 2
+    - name: Terms of Use
+      pageRef: /terms
+      weight: 3
+    - name: Privacy Policy
+      pageRef: /privacy-policy
+      weight: 4
