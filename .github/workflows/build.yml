@@ -1,0 +1,39 @@
+name: Build website
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+      - name: Set up Go
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: "1.27.4"
+          cache: false
+      - name: Set up Hugo
+        uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf # v3.3.0
+        with:
+          hugo-version: "0.171.0"
+          extended: true
+      - name: Download Hugo module
+        run: go mod download
+      - name: Install Node.js dependencies
+        run: npm ci --include=dev
+      - name: Build
+        run: |
+          chmod +x node_modules/sass-embedded/dist/bin/sass.js
+          ln -sf ../sass-embedded/dist/bin/sass.js node_modules/.bin/sass
+          export PATH="$PWD/node_modules/.bin:$PATH"
+          hugo --gc --minify

@@ -1,0 +1,7 @@
+{
+  "name": "tibiadata-website",
+  "private": true,
+  "workspaces": [
+    "packages/hugoautogen"
+  ]
+}
