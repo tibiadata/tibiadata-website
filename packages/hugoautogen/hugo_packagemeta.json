@@ -1,0 +1,14 @@
+{
+  "sum": "9100d30ba498fdc5",
+  "dependencySources": {
+    "dependencies": {},
+    "devDependencies": {
+      "autoprefixer": "github.com/tibiadata/tibiadata-website-theme",
+      "bootstrap": "github.com/tibiadata/tibiadata-website-theme",
+      "postcss": "github.com/tibiadata/tibiadata-website-theme",
+      "postcss-cli": "github.com/tibiadata/tibiadata-website-theme",
+      "postcss-prefix-custom-properties": "github.com/tibiadata/tibiadata-website-theme",
+      "sass-embedded": "github.com/tibiadata/tibiadata-website-theme"
+    }
+  }
+}
