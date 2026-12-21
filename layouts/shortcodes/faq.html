@@ -1,0 +1,28 @@
+{{ $counter := 0 }}
+{{ $sectionOrder := slice "Generic" "Billing" "Support" }}
+<div id="faq">
+    {{ range $index, $sectionName := $sectionOrder }}
+    <div class="accordion" id="faq{{ $sectionName }}">
+        <h2>{{ $sectionName }}</h2>
+        {{ range $index, $faq := index $.Page.Params.faq $sectionName }}
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+                <button class="accordion-button {{ if ne $counter 0 }}collapsed{{ end }}" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#faq{{ $sectionName }}{{ index $faq.question $index }}"
+                    aria-expanded="{{ if eq $counter 0 }}true{{ else }}false{{ end }}"
+                    aria-controls="faq{{ $sectionName }}{{ index $faq.question $index }}">
+                    {{ $faq.question }}
+                </button>
+            </h3>
+            <div id="faq{{ $sectionName }}{{ index $faq.question $index }}"
+                class="accordion-collapse collapse {{ if eq $counter 0 }}show{{ end }}" data-bs-parent="#faq">
+                <div class="accordion-body">
+                    {{ $faq.answer | safeHTML }}
+                </div>
+            </div>
+        </div>
+        {{ $counter = add $counter 1 }}
+        {{ end }}
+    </div>
+    {{ end }}
+</div>

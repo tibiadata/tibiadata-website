@@ -1,0 +1,17 @@
+[en]
+  languageName = ":us:"
+  [en.params]
+    description = "A RESTful API providing information in JSON format containing information from Tibia's official homepage tibia.com"
+    images = ["images/open-graph-image-en.png"]
+
+[se]
+  languageName = ":sweden:"
+  [se.params]
+    description = "En RESTful API som tillhandahåller information i JSON-format som innehåller information från Tibias officiella hemsida tibia.com."
+    images = ["images/open-graph-image-se.png"]
+
+[de]
+  languageName = ":de:"
+  [de.params]
+    description = "Eine RESTful API, die Informationen im JSON-Format bereitstellt, die Informationen von Tibias offizieller Homepage tibia.com enthalten."
+    images = ["images/open-graph-image-de.png"]

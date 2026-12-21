@@ -1,0 +1,12 @@
+author = "Tobias Lindberg"
+keywords = "tibiadataapi,tibiadata,tibia,api,go,golang"
+
+since = 2016
+customCSS = ["css/custom.css"]
+
+opengraph = true
+schema = false
+twitter_cards = true
+
+readmore  = true
+post_meta = ["author", "date", "translations"]

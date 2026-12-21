@@ -1,0 +1,13 @@
+repos:
+  - name: tibiadata-api-assets
+    url: https://github.com/TibiaData/tibiadata-api-assets
+  - name: tibiadata-api-docs
+    url: https://github.com/TibiaData/tibiadata-api-docs
+  - name: tibiadata-api-go
+    url: https://github.com/TibiaData/tibiadata-api-go
+  - name: tibiadata-docker-compose
+    url: https://github.com/TibiaData/tibiadata-docker-compose
+  - name: tibiadata-helm-charts
+    url: https://github.com/TibiaData/tibiadata-helm-charts
+  - name: tibiadata-website
+    url: https://github.com/TibiaData/tibiadata-website

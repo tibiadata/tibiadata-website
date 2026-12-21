@@ -1,0 +1,31 @@
+baseURL = "https://tibiadata.com/"
+title = "TibiaData"
+
+theme = "tibiadata-website-theme"
+publishdir = "_site"
+
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = true
+
+enableGitInfo = true
+enableRobotsTXT = true
+
+paginate = 20
+sectionPagesMenu = 'main'
+
+pygmentsstyle = "bw"
+pygmentscodefences = true
+pygmentscodefencesguesssyntax = true
+
+googleAnalytics = "G-XQ38MZZ32N"
+
+[social]
+  twitter = "TibiaData"
+
+[permalinks]
+  posts = "/:year/:month/:title/"
+
+[taxonomies]
+  category = "categories"
+  series = "series"
+  tag = "tags"

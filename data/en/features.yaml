@@ -1,0 +1,39 @@
+about:
+  - name: Official Fansite
+    description: Supported fansite since 2016.
+    icon: patch-check
+  - name: Free Services
+    description: No costs to access the data.
+    icon: currency-exchange
+  - name: Open Source
+    description: Code available on [GitHub](https://github.com/TibiaData).
+    icon: github
+  # - name: Our Community
+  #   description: Engage with users and developers.
+  #   icon: discord
+api:
+  - name: Easy to Use
+    description: Offers a developer-friendly API and documentation.
+    icon: activity
+  - name: Documentation
+    description: Clear and comprehensive swagger-based documentation.
+    icon: file-earmark-text
+  - name: No Rate-Limits
+    description: Unlimited and unrestricted access to the data from Tibia.
+    icon: infinity
+  - name: Reliable Data
+    description: Provides accurate and up-to-date information from Tibia.
+    icon: database
+  # - name: Flexible Integration
+  #   description: Can be seamlessly integrated into projects by our API.
+  #   icon: gear-wide-connected
+statistics:
+  - name: 30,000,000+
+    description: API requests per day.
+    icon: graph-up
+  - name: 7,500+
+    description: Unique users per day.
+    icon: people
+  - name: 10+
+    description: Contributing developers.
+    icon: code-slash

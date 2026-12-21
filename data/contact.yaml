@@ -1,0 +1,17 @@
+email:
+  info: info@tibiadata.com
+  support: support@tibiadata.com
+
+social_media:
+  - name: GitHub
+    url: https://github.com/TibiaData
+    icon: github
+  - name: Twitter
+    url: https://twitter.com/TibiaData
+    icon: twitter-x
+  - name: Facebook
+    url: https://www.facebook.com/TibiaData
+    icon: facebook
+  - name: Discord
+    url: https://discord.gg/zpAbn9J8WW
+    icon: discord
