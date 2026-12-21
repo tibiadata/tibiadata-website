@@ -10,7 +10,7 @@
     <div class="px-3 md:px-4 pt-4 md:pt-0">
       <h2 id="page-sidebar-heading" class="pb-2 border-bottom">{{ .title }}</h2>
       {{ range $index, $link := site.Params.commonSidebarLinks }}
-        {{ partial "sidebar-item.html" (dict "link" $link "first" (eq $index 0) "compact" true) }}
+        {{ partial "sidebar-item.html" (dict "link" $link "first" (eq $index 0)) }}
       {{ end }}
       {{ range .links }}
         {{ partial "sidebar-item.html" (dict "link" .) }}

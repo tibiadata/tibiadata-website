@@ -6,12 +6,8 @@
       <h3 class="h4">{{ .title }}</h3>
       {{ $href := .url }}
       {{ if strings.HasPrefix $href "/" }}{{ $href = $href | relURL }}{{ end }}
-      {{ if $.compact }}
-        <p class="mb-0">{{ .description }}<br><a href="{{ $href }}">{{ .text }} <span aria-hidden="true">&rarr;</span></a></p>
-      {{ else }}
-        <p class="mb-2">{{ .description }}</p>
-        <p><a href="{{ $href }}">{{ .text }} <span aria-hidden="true">&rarr;</span></a></p>
-      {{ end }}
+      <p class="mb-2">{{ .description }}</p>
+      <p class="mb-0"><a href="{{ $href }}">{{ .text }} <span aria-hidden="true">&rarr;</span></a></p>
     </div>
   </div>
 {{ end }}

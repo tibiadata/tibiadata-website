@@ -19,6 +19,12 @@ function assertCommonSidebarLinks(html) {
   assert.equal(headings.filter((heading) => heading === "Open source").length, 1);
   assert.match(aside, /href="\/about\/"/);
   assert.match(aside, /href="https:\/\/github\.com\/tibiadata"/);
+  const paragraphs = [...aside.matchAll(/<p\b[^>]*>[\s\S]*?<\/p>/g)].map((match) => match[0]);
+  assert.equal(paragraphs.length, headings.length * 2);
+  for (let i = 0; i < paragraphs.length; i += 2) {
+    assert.match(paragraphs[i], /^<p class="mb-2">/);
+    assert.match(paragraphs[i + 1], /^<p class="mb-0"><a href=/);
+  }
 }
 
 test("info pages render their own sidebar without losing their content", () => {
