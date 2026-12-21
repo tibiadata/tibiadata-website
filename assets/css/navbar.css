@@ -1,0 +1,19 @@
+.site-header .site-nav a,
+.site-header .site-brand,
+.site-header .site-nav a:hover,
+.site-header .site-nav a:focus-visible,
+.site-header .site-brand:hover,
+.site-header .site-brand:focus-visible {
+  text-decoration: none;
+}
+
+.site-header .site-nav a:hover,
+.site-header .site-brand:hover,
+.site-header .site-nav a[aria-current="page"] {
+  color: #b7e0f6;
+}
+
+.site-header a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 0.35rem;
+}

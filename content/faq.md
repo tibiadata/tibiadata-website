@@ -1,8 +1,27 @@
 ---
 title: FAQ
+layout: info
+eyebrow: Help and answers
+intro: Here are some frequently asked questions about TibiaData.
+sidebar:
+  title: Need more help?
+  links:
+    - title: API documentation
+      icon: book
+      description: Explore the API and its endpoints.
+      text: Explore the docs
+      url: https://docs.tibiadata.com/
+    - title: Service status
+      icon: activity
+      description: Check the status of TibiaData services.
+      text: View status
+      url: https://status.tibiadata.com/
+    - title: Get in touch
+      icon: chat-dots
+      description: Still have a question or want to report a problem?
+      text: Contact us
+      url: /contact/
 ---
-
-Here are some frequently asked questions about TibiaData.
 
 ## Are there any rate limits? {#rate-limit}
 

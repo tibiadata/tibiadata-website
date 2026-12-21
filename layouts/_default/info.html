@@ -5,50 +5,63 @@
   <link rel="stylesheet" href="{{ $pageStyles.RelPermalink }}" integrity="{{ $pageStyles.Data.Integrity }}" crossorigin="anonymous">
   {{ $iconLicense := resources.FromString "licenses/bootstrap-icons.txt" (readFile "node_modules/bootstrap-icons/LICENSE") }}
   <!-- Bootstrap Icons license: {{ $iconLicense.RelPermalink }} -->
-  <article class="info-page{{ if .Params.timeline }} info-page--with-timeline{{ end }}">
-    <header class="info-page-header">
-      <p class="home-api-eyebrow">{{ .Params.eyebrow }}</p>
-      <h1>{{ .Title }}</h1>
-      <div class="info-page-intro">{{ .Content }}</div>
-    </header>
-    <section class="info-page-section" aria-labelledby="info-page-heading">
-      <h2 id="info-page-heading">{{ .Params.sectionTitle }}</h2>
-      <ul class="home-api-grid">
-        {{ range .Params.cards }}
-          <li class="home-api-card info-page-card{{ if .wide }} info-page-card-wide{{ end }}">
-            {{ $icon := resources.FromString (printf "icons/info/%s.svg" .icon) (readFile (printf "node_modules/bootstrap-icons/icons/%s.svg" .icon)) }}
-            <div class="home-api-card-heading">
-              <span class="home-api-icon"><img src="{{ $icon.RelPermalink }}" width="22" height="22" alt=""></span>
-              <h3>{{ .title }}</h3>
-            </div>
-            <div class="info-page-card-body">{{ $.Page.RenderString (dict "display" "block") .body }}</div>
-          </li>
-        {{ end }}
-      </ul>
-    </section>
-    {{ with .Params.timeline }}
-      <section class="info-timeline" aria-labelledby="timeline-heading">
-        <div class="info-timeline-intro">
-          <p class="home-api-eyebrow">Our story</p>
-          <h2 id="timeline-heading">The journey so far</h2>
-          <p>From the first API release to the latest chapter of TibiaData.</p>
-        </div>
-        <ol class="info-timeline-list">
-          {{ range . }}
-            <li class="info-timeline-item">
-              <time datetime="{{ .date }}">{{ time.Format "2 January 2006" .date }}</time>
-              <h3>{{ .title }}</h3>
-              <p>{{ .description }}</p>
-            </li>
+  <div class="row">
+    <div class="col-12 md:col-7 lg:col-8">
+      <div class="px-3 md:px-4">
+        <article class="info-page{{ if .Params.timeline }} info-page--with-timeline{{ end }}">
+          <header class="info-page-header">
+            <p class="home-api-eyebrow">{{ .Params.eyebrow }}</p>
+            <h1>{{ .Title }}</h1>
+            <div class="info-page-intro">{{ with .Params.intro }}<p>{{ . }}</p>{{ else }}{{ .Content }}{{ end }}</div>
+          </header>
+          {{ if .Params.cards }}
+            <section class="info-page-section" aria-labelledby="info-page-heading">
+              <h2 id="info-page-heading">{{ .Params.sectionTitle }}</h2>
+              <ul class="home-api-grid">
+                {{ range .Params.cards }}
+                  <li class="home-api-card info-page-card{{ if .wide }} info-page-card-wide{{ end }}">
+                    {{ $icon := resources.FromString (printf "icons/info/%s.svg" .icon) (readFile (printf "node_modules/bootstrap-icons/icons/%s.svg" .icon)) }}
+                    <div class="home-api-card-heading">
+                      <span class="home-api-icon"><img src="{{ $icon.RelPermalink }}" width="22" height="22" alt=""></span>
+                      <h3>{{ .title }}</h3>
+                    </div>
+                    <div class="info-page-card-body">{{ $.Page.RenderString (dict "display" "block") .body }}</div>
+                  </li>
+                {{ end }}
+              </ul>
+            </section>
+          {{ else }}
+            <div class="info-faq">{{ .Content }}</div>
           {{ end }}
-        </ol>
+          {{ with .Params.timeline }}
+            <section class="info-timeline" aria-labelledby="timeline-heading">
+              <div class="info-timeline-intro">
+                <p class="home-api-eyebrow">Our story</p>
+                <h2 id="timeline-heading">The journey so far</h2>
+                <p>From the first API release to the latest chapter of TibiaData.</p>
+              </div>
+              <ol class="info-timeline-list">
+                {{ range . }}
+                  <li class="info-timeline-item">
+                    <time datetime="{{ .date }}">{{ time.Format "2 January 2006" .date }}</time>
+                    <h3>{{ .title }}</h3>
+                    <p>{{ .description }}</p>
+                  </li>
+                {{ end }}
+              </ol>
+            </section>
+          {{ end }}
+        </article>
+      </div>
+    </div>
+    {{ partial "page-sidebar.html" . }}
+  </div>
+  {{ if and .Params.timeline site.Params.socialSection.enabled site.Params.footer.social }}
+    <div class="px-3 md:px-4">
+      <section class="site-social-follow" aria-labelledby="social-follow-title">
+        <h2 id="social-follow-title">{{ site.Params.socialSection.title | default (i18n "tibiadataFollowSocial" | default "Follow us on social media") }}</h2>
+        {{ partial "social-links.html" (dict "links" site.Params.footer.social "large" true) }}
       </section>
-      {{ if and site.Params.socialSection.enabled site.Params.footer.social }}
-        <section class="site-social-follow" aria-labelledby="social-follow-title">
-          <h2 id="social-follow-title">{{ site.Params.socialSection.title | default (i18n "tibiadataFollowSocial" | default "Follow us on social media") }}</h2>
-          {{ partial "social-links.html" (dict "links" site.Params.footer.social "large" true) }}
-        </section>
-      {{ end }}
-    {{ end }}
-  </article>
+    </div>
+  {{ end }}
 {{ end }}

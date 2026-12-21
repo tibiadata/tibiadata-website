@@ -1,0 +1,13 @@
+{{ with .link }}
+  <div class="d-flex align-items-start gap-3 pb-5{{ if $.first }} pt-3{{ end }}">
+    {{ $icon := resources.FromString (printf "icons/sidebar/%s.svg" .icon) (readFile (printf "node_modules/bootstrap-icons/icons/%s.svg" .icon)) }}
+    <img src="{{ $icon.RelPermalink }}" width="28" height="28" alt="" class="flex-shrink-0">
+    <div>
+      <h3 class="h4">{{ .title }}</h3>
+      {{ $href := .url }}
+      {{ if strings.HasPrefix $href "/" }}{{ $href = $href | relURL }}{{ end }}
+      <p class="mb-4">{{ .description }}</p>
+      <p class="mb-0"><a href="{{ $href }}">{{ .text }} <span aria-hidden="true">&rarr;</span></a></p>
+    </div>
+  </div>
+{{ end }}

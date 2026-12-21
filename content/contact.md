@@ -3,6 +3,24 @@ title: Contact us
 layout: info
 eyebrow: Get in touch
 sectionTitle: Contact details
+sidebar:
+  title: Helpful resources
+  links:
+    - title: Frequently asked questions
+      icon: question-circle
+      description: Find answers about the API, rate limits, and caching.
+      text: Browse the FAQ
+      url: /faq/
+    - title: API documentation
+      icon: book
+      description: Explore the API and its endpoints.
+      text: Explore the docs
+      url: https://docs.tibiadata.com/
+    - title: Service status
+      icon: activity
+      description: Check the status of TibiaData services.
+      text: View status
+      url: https://status.tibiadata.com/
 cards:
   - title: Email
     icon: envelope

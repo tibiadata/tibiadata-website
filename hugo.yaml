@@ -9,6 +9,35 @@ module:
     - path: github.com/tibiadata/tibiadata-website-theme
 
 params:
+  commonSidebarLinks:
+    - title: Official fansite
+      icon: patch-check
+      description: TibiaData is a supported Tibia fansite.
+      text: Discover TibiaData
+      url: /about/
+    - title: Open source
+      icon: github
+      description: Explore the projects behind TibiaData.
+      text: View on GitHub
+      url: https://github.com/tibiadata
+  sidebar:
+    title: Explore TibiaData
+    links:
+      - title: API documentation
+        icon: book
+        description: Explore the API and its endpoints.
+        text: Explore the docs
+        url: https://docs.tibiadata.com/
+      - title: Frequently asked questions
+        icon: question-circle
+        description: Find answers about using TibiaData.
+        text: Browse the FAQ
+        url: /faq/
+      - title: Get in touch
+        icon: chat-dots
+        description: Have a question or feedback?
+        text: Contact us
+        url: /contact/
   socialSection:
     enabled: true
   footer:
