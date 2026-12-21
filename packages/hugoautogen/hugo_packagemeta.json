@@ -1,10 +1,11 @@
 {
-  "sum": "9100d30ba498fdc5",
+  "sum": "2044df77de581f59",
   "dependencySources": {
     "dependencies": {},
     "devDependencies": {
       "autoprefixer": "github.com/tibiadata/tibiadata-website-theme",
       "bootstrap": "github.com/tibiadata/tibiadata-website-theme",
+      "bootstrap-icons": "github.com/tibiadata/tibiadata-website-theme",
       "postcss": "github.com/tibiadata/tibiadata-website-theme",
       "postcss-cli": "github.com/tibiadata/tibiadata-website-theme",
       "postcss-prefix-custom-properties": "github.com/tibiadata/tibiadata-website-theme",

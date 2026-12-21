@@ -25,8 +25,13 @@ The Sass commands select the pinned embedded Dart Sass executable; repeat them
 after each `npm ci`. With the same `PATH`, run `hugo server` to preview changes
 locally. Hugo writes the build to `public/`.
 
-Edit `content/_index.md` for the home page and add Markdown pages under
-`content/`. Configure menus, languages, and other site settings in `hugo.yaml`.
+Edit `content/_index.md` for the home page and its API categories, and add
+Markdown pages under `content/`. Publish dated posts under `content/blog/`;
+the home page displays the five most recent published posts at build time.
+Existing WordPress posts have not yet been imported. Configure menus,
+languages, and other site settings in `hugo.yaml`.
+Run `node --test tests/recent-posts.test.cjs` with the same `PATH` to check
+the home page's recent-post selection.
 The theme provides English and German interface translations; see its README
 for multilingual content and branding options.
 

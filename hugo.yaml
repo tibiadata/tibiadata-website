@@ -75,7 +75,7 @@ menus:
       pageRef: /about
       weight: 1
     - name: Blog
-      url: https://tibiadata.com/blog/
+      pageRef: /blog
       weight: 2
     - name: Contact
       pageRef: /contact

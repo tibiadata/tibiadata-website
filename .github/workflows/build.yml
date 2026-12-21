@@ -37,3 +37,4 @@ jobs:
           ln -sf ../sass-embedded/dist/bin/sass.js node_modules/.bin/sass
           export PATH="$PWD/node_modules/.bin:$PATH"
           hugo --gc --minify
+          node --test tests/recent-posts.test.cjs
