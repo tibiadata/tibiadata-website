@@ -22,7 +22,7 @@ function assertCommonSidebarLinks(html) {
   const paragraphs = [...aside.matchAll(/<p\b[^>]*>[\s\S]*?<\/p>/g)].map((match) => match[0]);
   assert.equal(paragraphs.length, headings.length * 2);
   for (let i = 0; i < paragraphs.length; i += 2) {
-    assert.match(paragraphs[i], /^<p class="mb-2">/);
+    assert.match(paragraphs[i], /^<p class="mb-4">/);
     assert.match(paragraphs[i + 1], /^<p class="mb-0"><a href=/);
   }
 }
