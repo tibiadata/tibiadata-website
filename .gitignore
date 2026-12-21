@@ -22,3 +22,4 @@ hugo.linux
 
 # Ignore generated folder (for GitHub Pages deploy)
 /_site/
+.DS_Store
