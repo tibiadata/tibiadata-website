@@ -61,15 +61,27 @@ params:
 
 menus:
   main:
+    - name: Home
+      pageRef: /
+      weight: 1
+    - name: Blog
+      pageRef: /blog
+      weight: 2
+    - name: Docs
+      url: https://docs.tibiadata.com/
+      weight: 3
+    - name: Status
+      url: https://status.tibiadata.com/
+      weight: 4
     - name: About
       pageRef: /about
-      weight: 1
+      weight: 5
     - name: FAQ
       pageRef: /faq
-      weight: 2
+      weight: 6
     - name: Contact
       pageRef: /contact
-      weight: 3
+      weight: 7
   footer:
     - name: About
       pageRef: /about
