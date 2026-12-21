@@ -34,6 +34,7 @@ Run `node --test tests/recent-posts.test.cjs` with the same `PATH` to check
 the home page's recent-post selection.
 The theme provides English and German interface translations; see its README
 for multilingual content and branding options.
+The color mode follows the visitor's system preference.
 
 The configured base URL is a placeholder, not a deployment target. Set the
 correct base URL before publishing. There is no deployment workflow in this

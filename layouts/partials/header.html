@@ -1,5 +1,5 @@
-{{ $navStyles := resources.Get "css/navbar.css" | minify | fingerprint }}
-<link rel="stylesheet" href="{{ $navStyles.RelPermalink }}" integrity="{{ $navStyles.Data.Integrity }}" crossorigin="anonymous">
+{{ $siteStyles := resources.Get "css/site.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $siteStyles.RelPermalink }}" integrity="{{ $siteStyles.Data.Integrity }}" crossorigin="anonymous">
 <header class="site-header">
   <nav class="site-navbar container container-xxl" aria-label="{{ i18n "tibiadataMainNavigation" | default "Main navigation" }}">
     <a class="site-brand" href="{{ site.Home.RelPermalink }}">
