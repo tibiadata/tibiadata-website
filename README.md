@@ -1,5 +1,7 @@
 # TibiaData website
 
+[![GitHub license](https://img.shields.io/github/license/TibiaData/tibiadata-website)](https://github.com/TibiaData/tibiadata-website/blob/main/LICENSE)
+
 This is the Hugo source for the TibiaData website. It uses the
 [TibiaData website theme](https://github.com/tibiadata/tibiadata-website-theme)
 as a pinned Hugo Module.
