@@ -26,7 +26,8 @@
 }
 
 .info-page-section .home-api-grid {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  /* Half the 1rem grid gap keeps the layout to at most two columns. */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(16rem, calc(50% - 0.5rem))), 1fr));
 }
 
 .info-page--with-timeline .home-api-card:first-child,
